@@ -25,3 +25,12 @@ This workflow demonstrates an approach to reducing manual data handling through 
 3. n8n receives and processes the incoming data.
 4. The workflow sends the lead record to Supabase.
 5. Supabase stores the lead information
+## 📂 Project Presentation
+
+Explore the workflow and project implementation:
+
+[View n8n Automation Project Presentation](https://docs.google.com/presentation/d/1vmoB6R3NUq3MrNe9lwJ_tvOt-9cFHscm7ZURvPLFuPQ/edit?usp=sharing)
+
+## 🌐 Live Portfolio
+
+[View My AI Automation Portfolio](https://sites.google.com/view/syeda-saba-ai-automation-portf/home)
